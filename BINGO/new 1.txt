@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BINGO</title>
+</head>
+
+<body>
+<h1>BINGO </h1>
+
+</body>
+<table>
+<tr>
+<td>Putovao je van zemlje </td>
+<td>letio je avionom </td>
+<td>Ima više od troje barće i sestara </td>
+<td>Ima više od pet kućnih ljubimaca  </td>
+<td>Voli jesti kisele krastavce  </td>
+
+</tr>
+<table>
+</html>
